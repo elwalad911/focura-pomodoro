@@ -153,3 +153,7 @@ error dikirim sebagai kode `AppError` lalu diterjemahkan di UI dengan `s.error(k
 - **Android toolchain: cmdline-tools missing** → Android Studio → SDK Manager → SDK Tools → *Android SDK Command-line Tools*, lalu `flutter doctor --android-licenses`.
 - **Musik tidak terdengar di web** → klik dulu di halaman (aturan autoplay browser) dan pastikan volume tidak 0.
 - **Terjemahan "Coba terjemahkan lagi"** → kuota harian MyMemory habis atau sedang offline; teks asli tetap tampil.
+
+## Cara Donwload aplikasi
+lewat link demo atau bisa juga git clone lewat github
+
