@@ -1,7 +1,7 @@
 # Focura — Pomodoro Timer & Task Manager
 
 Aplikasi mobile Flutter untuk membantu mahasiswa dan pekerja mengelola waktu dengan **Teknik Pomodoro**:
-sesi fokus 25 menit, istirahat pendek 5 menit, dan istirahat panjang 15 menit setiap 4 sesi.
+sesi fokus 25 menit, istirahat pendek 5 menit, dan istirahat panjang 15 menit setiap 4 sesi. meningkatkan produktifitas dan fokus dalam belajar
 
 **Kelompok 10 – Teknik Informatika, Universitas Darussalam Gontor**
 
